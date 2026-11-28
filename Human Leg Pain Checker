@@ -1,0 +1,39 @@
+#include <stdio.h>
+
+int main()
+{
+    int choice;
+
+    printf("HUMAN LEG PAIN CHECKER\n");
+    printf("1. Thigh Pain\n");
+    printf("2. Knee Pain\n");
+    printf("3. Ankle Pain\n");
+    printf("4. Foot Pain\n");
+
+    printf("Enter your choice: ");
+    scanf("%d", &choice);
+
+    switch(choice)
+    {
+        case 1:
+            printf("Selected: Thigh Pain");
+            break;
+
+        case 2:
+            printf("Selected: Knee Pain");
+            break;
+
+        case 3:
+            printf("Selected: Ankle Pain");
+            break;
+
+        case 4:
+            printf("Selected: Foot Pain");
+            break;
+
+        default:
+            printf("Invalid Choice");
+    }
+
+    return 0;
+}
